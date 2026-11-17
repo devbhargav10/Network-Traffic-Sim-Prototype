@@ -1,0 +1,11 @@
+.next/
+.next-simulator/
+.next-build/
+node_modules/
+backend/.venv/
+__pycache__/
+*.py[cod]
+out/
+*.log
+.env*
+!.env.example

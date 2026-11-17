@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1116;color:#e6e9ee;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input,select,textarea{font:inherit}
+.panel{background:#151a21;border:1px solid #262e38;border-radius:12px}
+.muted{color:#8b96a3}
+.btn{border:1px solid #34414d;background:#202832;padding:9px 13px;border-radius:8px;font-size:13px}
+.btn:hover{border-color:#4fd8c4}
+.btn-primary{background:#4fd8c4;color:#071411;border-color:#4fd8c4;font-weight:700}
+.field{width:100%;background:#0e141b;border:1px solid #303b47;border-radius:8px;padding:10px 12px;color:#e6e9ee;outline:none}
+.field:focus{border-color:#4fd8c4}
+.label{display:block;font-size:12px;color:#aab4bf;margin-bottom:6px}
+.table{width:100%;border-collapse:collapse;font-size:13px}
+.table th{text-align:left;color:#8b96a3;font-weight:500;padding:12px;border-bottom:1px solid #29323c}
+.table td{padding:12px;border-bottom:1px solid #242d36}
+.badge{display:inline-flex;border:1px solid #34414d;border-radius:20px;padding:3px 8px;font-size:11px;color:#aeb9c4}
+.badge-green{color:#3ecf8e;border-color:#28684d;background:#11271f}
+.badge-amber{color:#f5a623;border-color:#6d5122;background:#2b2110}

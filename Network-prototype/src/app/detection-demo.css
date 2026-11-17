@@ -1,0 +1,46 @@
+.detection-demo{margin:0 0 20px;padding:15px 16px 14px;background:#fff;border:1px solid var(--border);border-radius:6px}
+.detection-demo-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:12px}
+.detection-demo-heading h2{font-size:14px;font-weight:600;margin:0}
+.detection-demo-heading p{font-size:10px;color:var(--muted);margin:4px 0 0}
+.demo-controls{display:flex;align-items:center;gap:9px}
+.synthetic-badge{height:25px;padding:0 8px;border:1px solid #d8e5dc;border-radius:4px;background:#f5faf6;color:#49745a;display:flex;align-items:center;gap:6px;font:8px var(--mono);white-space:nowrap}
+.synthetic-badge i{width:6px;height:6px;background:#3b9c68;border-radius:50%}
+.demo-button{min-height:34px;padding:0 10px;border:1px solid #c9d9cf;border-radius:4px;background:#f6faf7;color:#246a4c;font-size:10px;font-weight:600;white-space:nowrap;cursor:pointer}
+.demo-button:hover{background:#eaf4ee}
+.detection-demo-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);gap:18px;align-items:start}
+.detection-chart-panel,.detection-alert-panel{min-width:0}
+.detection-chart-header,.alert-panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.detection-chart-header>div:first-child,.alert-panel-head>div:first-child{display:flex;flex-direction:column;gap:4px}
+.detection-chart-header b,.alert-panel-head b{font-size:11px;font-weight:600}
+.detection-chart-header span,.alert-panel-head>div>span{font-size:11px;color:#69756e}
+.peak-readout{display:flex;align-items:baseline;gap:6px}
+.peak-readout strong{font:600 18px var(--mono);color:#a8403d}
+.peak-readout span{font-size:11px;color:#69756e}
+.detection-chart-wrap{width:100%;height:180px;margin-top:4px}
+.detection-chart{display:block;width:100%;height:100%;overflow:visible}
+.detection-gridline{stroke:#e7ece8;stroke-width:1;fill:none}
+.detection-axis-label,.detection-axis-title{fill:#58665d;font:11px var(--mono)}
+.detection-threshold{stroke:#c4675e;stroke-width:1;stroke-dasharray:4 4;fill:none}
+.detection-threshold-label{fill:#963f39;font:11px var(--font)}
+.detection-area{fill:#1b987324;pointer-events:none}
+.detection-line{fill:none;stroke:#16876d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.detection-peak{fill:#fff;stroke:#b54740;stroke-width:3}
+.detection-peak-label{fill:#963f39;font:600 12px var(--mono)}
+.chart-footer{display:flex;justify-content:space-between;align-items:center;color:#58665d;font-size:11px;padding-top:5px}
+.chart-footer>span:first-child{display:flex;align-items:center;gap:6px}
+.chart-key{width:9px;height:3px;background:#16876d}
+.alert-count{font:9px var(--mono);color:#824d34;background:#fbf3ed;padding:5px 7px;border-radius:3px}
+.alert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:8px;border-top:1px solid #edf0ee}
+.alert-cell{min-height:31px;display:grid;grid-template-columns:14px 1fr auto;align-items:center;gap:6px;padding:4px 6px;border-bottom:1px solid #edf0ee;color:#657168}
+.alert-cell:nth-child(odd){border-right:1px solid #edf0ee}
+.alert-cell.alert-fired{color:#36453c}
+.alert-mark{font-size:13px;line-height:1;text-align:center;color:#87938a}
+.alert-mark.high{color:#bd7839}
+.alert-mark.medium{color:#a88b32}
+.alert-mark.critical{font-weight:700;color:#b83d38}
+.alert-name{font-size:11px}
+.alert-cell strong{font:500 11px var(--mono);color:#657168}
+.alert-cell.alert-fired strong{color:#963f39}
+.alert-disclaimer{margin-top:9px;color:#58665d;font-size:11px;line-height:1.4}
+@media(max-width:900px){.detection-demo-grid{grid-template-columns:1fr}.detection-alert-panel{margin-top:4px}}
+@media(max-width:640px){.detection-demo{padding:12px 10px}.detection-demo-heading{align-items:flex-start;flex-direction:column}.demo-controls{width:100%;justify-content:space-between;flex-wrap:wrap}.synthetic-badge{font-size:8px}.detection-demo-grid{grid-template-columns:minmax(0,1fr);gap:12px}.detection-chart-wrap{height:165px}.detection-axis-label{font-size:12px}.detection-axis-title,.detection-threshold-label{font-size:12px}.alert-grid{grid-template-columns:1fr}.alert-cell:nth-child(odd){border-right:0}}
